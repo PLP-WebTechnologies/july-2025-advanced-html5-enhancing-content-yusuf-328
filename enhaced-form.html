@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced Form</title>
+</head>
+<body>
+<header>
+    <h2>Hospital Resource</h2>
+    <p>Welcome to our central resource page for
+    medicl staff and patients.</p>
+</header>
+    <main>
+        <img src="./welison-franklin-1BcQAROQVXY-unsplash.jpg" alt="doctor's image" width="500" height="250">
+        <section class="sevicesOffered">
+        <h3> Services Offered</h3>
+        <ul type="square">
+            <li>Emergency Room(24/7)</li>
+             <li>Outpatient Department</li>
+              <li>Intensive Care Unit</li>
+               <li>Labotory & diagnostics</li>
+        </ul>
+        </section>
+        <section class="Schedule">
+        <table  border="3">
+            <thead>
+                <tr>
+                    <th>Doctor</th>
+                    <th>Specialty</th>
+                    <th>Available Days</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Sarah Lee</td>
+                    <td>Cardiology</td>
+                    <td>Mon</td>
+                </tr>
+                 <tr>
+                    <td>Sufyan Ali</td>
+                    <td>Obstetrics</td>
+                    <td>Tue</td>
+                </tr>
+                 <tr>
+                    <td>Tunde George</td>
+                    <td>Gastroenterology</td>
+                    <td>Wed</td>
+                </tr>
+                 <tr>
+                    <td>Kofi Parker</td>
+                    <td>Pathology</td>
+                    <td>Thu</td>
+                </tr>
+                 <tr>
+                    <td>Ahmad Salisu</td>
+                    <td>Pediatrics</td>
+                    <td>Fri</td>
+                </tr>
+                 <tr>
+                    <td>Ana Nana</td>
+                    <td>Radiology</td>
+                    <td>Sat</td>
+                </tr>
+                 <tr>
+                    <td>John Tree</td>
+                    <td>Neurology</td>
+                    <td>Sun</td>
+                </tr>
+            </tbody>
+        </table>
+        </section><br>
+        <video controls width="500" height="250" autoplay="on">
+            <source src="./istockphoto-2206247838-640_adpp_is.mp4" type="video/mp4">
+            Your browser does not support video playback
+        </video><br> 
+        <h3> Registration Form</h3>
+        <section class="form">
+        <form  action="#" method="post" enctype="multipart/form-data" autocomplete="on">
+    <fieldset>
+        <legend>Personal Information</legend>
+    <label for="name"> Full Name:</label>
+    <input placeholder="Enter Your name" tpye="text" id="name" name="name"><br><br>
+    <label for="email"> Email Address:</label>
+    <input type="email" placeholder="Enter Your Email" id="email" name="email"><br><br>
+    <label for="phone number">Phone Number:</label>
+    <input type="tel" id="phone" name="phone" pattern="^\+234\d{10}$" required><br><br>
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob" name="dob"><br><br>
+    <label for="country">Country:</label>
+    <input type="text" id="country" name="country" value="Nigeria" readonly>
+</fieldset><br>
+<fieldset>
+<legend>Medical Information</legend>
+<label for="bloodtype" >Blood Type</label>
+<select id="bloodtype" name="bloodtype" required>
+    <option value="">---Select---</option>
+    <option value="A+">A+</option>
+    <option value="A-">A-</option>
+    <option value="B+">B+</option>
+    <option value="B-">B-</option>
+    <option value="O+">O+</option>
+    <option value="O-">O-</option> 
+</select><br><br>
+<label for="allergies">Allergies</label>
+<textarea name="allergies" id="allergies" rows="5" col="50"></textarea>
+</fieldset><br>
+<fieldset>
+  <legend>Login Setup</legend>
+  <label for="Username">Username:</label>
+  <input type="text" id="name" name="name" placeholder="Username"><br><br> 
+  <label for="password">Password:</label>
+  <input type="password" required id="password" name="password" placeholder="password" minlength="6">
+</fieldset><br>
+<input type="submit" value="Register">
+  </form>
+</section>
+    </main>
+</body>
+</html>
